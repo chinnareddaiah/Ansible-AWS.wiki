@@ -12,3 +12,5 @@ chmod 400 key.pem
 
 ansible-playbook ec2create.yml --syntax-check
 ansible-playbook ec2create.yml
+
+ansible-playbook ec2.yml --ask-vault-pass
